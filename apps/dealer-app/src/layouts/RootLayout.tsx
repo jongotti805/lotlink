@@ -1,5 +1,5 @@
 import { Outlet } from '@tanstack/react-router'
-import { LayoutDashboard, Calendar, MessageSquare, Clock, BarChart3, Settings, LogOut, Menu } from 'lucide-react'
+import { LayoutDashboard, Calendar, MessageSquare, Clock, BarChart3, Settings, LogOut, Menu, Palette } from 'lucide-react'
 import { useState } from 'react'
 import { supabase } from '@/integrations/supabase'
 
@@ -9,6 +9,7 @@ const NAV_ITEMS = [
   { label: 'Conversations', href: '/conversations', icon: MessageSquare },
   { label: 'Schedule', href: '/schedule', icon: Clock },
   { label: 'Analytics', href: '/analytics', icon: BarChart3 },
+  { label: 'Branding', href: '/branding', icon: Palette },
   { label: 'Settings', href: '/settings', icon: Settings },
 ]
 

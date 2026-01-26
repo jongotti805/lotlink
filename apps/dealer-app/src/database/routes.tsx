@@ -13,6 +13,7 @@ import ConversationDetailPage from '../pages/conversations/[id]'
 import SchedulePage from '../pages/schedule'
 import AnalyticsPage from '../pages/analytics'
 import SettingsPage from '../pages/settings'
+import BrandingPage from '../pages/branding'
 import LoginPage from '../pages/auth/login'
 import NotFoundPage from '../pages/404'
 
@@ -69,6 +70,12 @@ const settingsRoute = createRoute({
     component: SettingsPage,
 })
 
+const brandingRoute = createRoute({
+    getParentRoute: () => rootRoute,
+    path: '/branding',
+    component: BrandingPage,
+})
+
 const loginRoute = createRoute({
     getParentRoute: () => rootRoute,
     path: '/login',
@@ -82,5 +89,6 @@ export const routeTree = rootRoute.addChildren([
     scheduleRoute,
     analyticsRoute,
     settingsRoute,
+    brandingRoute,
     loginRoute,
 ])
